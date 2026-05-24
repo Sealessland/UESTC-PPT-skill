@@ -1,0 +1,8 @@
+interface:
+  display_name: "UESTC PPT"
+  short_description: "Build UESTC-style report decks"
+  brand_color: "#015CA4"
+  default_prompt: "Use $uestc-ppt to create or restyle a course-report PPT in the UESTC radio-report template."
+
+policy:
+  allow_implicit_invocation: true
